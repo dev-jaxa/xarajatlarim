@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11131c"/>
+      <stop offset="1" stop-color="#20243a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="86" y1="92" x2="172" y2="178" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b7cf6"/>
+      <stop offset="1" stop-color="#6655d9"/>
+    </linearGradient>
+    <linearGradient id="line" x1="756" y1="79" x2="1094" y2="302" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9c8cff"/>
+      <stop offset="1" stop-color="#6655d9"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#fff" stroke-opacity=".035"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+  <circle cx="1104" cy="66" r="172" fill="#7667e8" fill-opacity=".09"/>
+  <circle cx="110" cy="350" r="165" fill="#58c6a0" fill-opacity=".035"/>
+
+  <g transform="translate(78 83)">
+    <rect width="86" height="86" rx="25" fill="url(#accent)"/>
+    <path d="M24 29h37a5 5 0 0 1 5 5v35H28a8 8 0 0 1-8-8V34a5 5 0 0 1 4-5Z" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M20 39h39a7 7 0 0 1 7 7v4H48a8 8 0 0 0 0 16h18" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="49" cy="58" r="2.7" fill="#fff"/>
+  </g>
+  <text x="78" y="224" fill="#f6f5ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="-2">Xarajatlarim</text>
+  <circle cx="451" cy="205" r="5" fill="#8b7cf6"/>
+  <text x="80" y="274" fill="#b8bdd0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21">Shaxsiy xarajatlar va kommunal to‘lovlar nazoratda.</text>
+  <g font-family="SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" letter-spacing="1.1">
+    <text x="82" y="344" fill="#8791aa">REACT · TYPESCRIPT · SQLITE · LOCAL-FIRST</text>
+  </g>
+
+  <g transform="translate(714 65)">
+    <rect x="0" y="0" width="410" height="294" rx="20" fill="#191c29" stroke="#41445b" stroke-width="1.5"/>
+    <path d="M1 53h408" stroke="#34374b"/>
+    <circle cx="25" cy="27" r="5" fill="#fb777c"/>
+    <circle cx="43" cy="27" r="5" fill="#f4c45f"/>
+    <circle cx="61" cy="27" r="5" fill="#61c9a4"/>
+    <text x="94" y="32" fill="#9ca3b8" font-family="SFMono-Regular,Consolas,monospace" font-size="12">xarajatlarim.dashboard</text>
+    <rect x="24" y="76" width="362" height="78" rx="12" fill="#222536" stroke="#383b51"/>
+    <rect x="41" y="94" width="38" height="38" rx="11" fill="#322e55"/>
+    <path d="M50 119V105h7v14m4 0V99h7v20" stroke="#a99bff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="96" y="105" fill="#8d93a8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">JAMI XARAJATLAR</text>
+    <text x="96" y="132" fill="#f4f3ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">2 302 000 so‘m</text>
+    <rect x="24" y="171" width="171" height="98" rx="12" fill="#222536" stroke="#383b51"/>
+    <text x="41" y="195" fill="#969cb0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">KATEGORIYALAR</text>
+    <path d="M43 242h128" stroke="#34374b" stroke-width="8" stroke-linecap="round"/>
+    <path d="M43 242h82" stroke="url(#line)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M43 257h128" stroke="#34374b" stroke-width="8" stroke-linecap="round"/>
+    <path d="M43 257h55" stroke="#67c8a4" stroke-width="8" stroke-linecap="round"/>
+    <rect x="210" y="171" width="176" height="98" rx="12" fill="#222536" stroke="#383b51"/>
+    <text x="227" y="195" fill="#969cb0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">SO‘NGGI YOZUVLAR</text>
+    <path d="M228 215h139M228 237h118M228 259h132" stroke="#646a7e" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="228" cy="215" r="4" fill="#a99bff"/>
+    <circle cx="228" cy="237" r="4" fill="#67c8a4"/>
+    <circle cx="228" cy="259" r="4" fill="#e7a77e"/>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/readme-banner.svg" alt="Xarajatlarim — shaxsiy xarajat va kommunal to‘lovlarni kuzatish ilovasi" width="100%" />
+
 # Xarajatlarim
 
 **Shaxsiy xarajatlar va kommunal to‘lovlarni tartib bilan kuzatish uchun web-ilova.**

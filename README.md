@@ -2,7 +2,7 @@
 
 # Xarajatlarim
 
-**Shaxsiy xarajatlar va kommunal to‘lovlarni tartib bilan kuzatish uchun lokal web-ilova.**
+**Shaxsiy xarajatlar va kommunal to‘lovlarni tartib bilan kuzatish uchun web-ilova.**
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=111827)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -28,7 +28,7 @@ O‘zbekcha · Русский · English &nbsp; | &nbsp; Oq va qora tema
 }
 ```
 
-Xarajatlarni yozib boring, kategoriyalar bo‘yicha taqsimotni ko‘ring va kommunal to‘lovlar muddatini kuzating. Ilova bitta qurilmada lokal ishlaydi; profil va yozuvlar server hisobiga bog‘lanmaydi.
+Xarajatlarni yozib boring, kategoriyalar bo‘yicha taqsimotni ko‘ring va kommunal to‘lovlar muddatini kuzating. [GitHub Pages demo](https://dev-jaxa.github.io/xarajatlarim/) alohida HTML sahifalar va brauzer `localStorage`idan foydalanadi. Shu sabab Pages demo ma’lumotlari faqat joriy brauzer va qurilmada saqlanadi. Lokal server rejimida esa ma’lumotlar SQLite’da saqlanadi.
 
 ## ✨ Imkoniyatlar
 
@@ -39,7 +39,7 @@ Xarajatlarni yozib boring, kategoriyalar bo‘yicha taqsimotni ko‘ring va komm
 | **Kommunal to‘lovlar** | Elektr, gaz, suv, isitish, internet va boshqa to‘lovlarni kuzatish; holatini o‘zgartirish |
 | **Profil** | Ism, profil rasmi yoki ichki ikonka shablonini tanlash |
 | **Shaxsiylashtirish** | O‘zbek, rus va ingliz tillari; oq/qora tema; bo‘lim ikonkalari; bosh sahifa vidjetlari tartibi |
-| **Saqlash** | Xarajat, to‘lov va sozlamalar mahalliy SQLite bazasida saqlanadi |
+| **Saqlash** | GitHub Pages’da brauzer `localStorage`i; lokal serverda SQLite bazasi |
 
 ## ❯ `./run_local.sh`
 
@@ -71,6 +71,8 @@ Production build:
 npm run build
 npm start
 ```
+
+`main` branch’iga push qilinganda GitHub Actions loyiha uchun `/xarajatlarim/` manzil bazasi bilan statik build yaratib, GitHub Pages’ga joylaydi. GitHub repository sozlamalarida **Settings → Pages → Build and deployment → Source: GitHub Actions** tanlangan bo‘lishi kerak.
 
 ## 🧰 Texnologiyalar
 

@@ -1,0 +1,10 @@
+export const CATEGORIES = ['Oziq-ovqat', 'Transport', 'Uy-joy', 'Sog‘liq', 'Ta’lim', 'Ko‘ngilochar', 'Boshqa'] as const;
+export type Category = typeof CATEGORIES[number];
+export type Expense = { id: number; amount: number; category: Category; expenseDate: string; note: string | null };
+export type Summary = { total: number; count: number; byCategory: { category: Category; total: number; count: number }[] };
+export type ExpenseInput = Omit<Expense, 'id'>;
+export const UTILITY_SERVICES = ['Elektr', 'Gaz', 'Suv', 'Isitish', 'Internet', 'Boshqa'] as const;
+export type UtilityService = typeof UTILITY_SERVICES[number];
+export type UtilityPayment = { id: number; service: UtilityService; amount: number; dueDate: string; paid: boolean; note: string | null };
+export type UtilityInput = Omit<UtilityPayment, 'id'>;
+export type AppSettings = { name: string; language: 'uz' | 'ru' | 'en'; theme: 'light' | 'dark'; stickers: Record<string, string>; dashboardOrder: string[]; avatar: string; onboardingComplete: boolean };
